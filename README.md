@@ -1,5 +1,12 @@
 # X Algorithm Mastery
 
+**📈 Beat the X Algorithm** — Rules, strategies, and tactics that actually work. Stop getting shadowbanned.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+[![X](https://img.shields.io/badge/X-@NextXFrontier-000000?style=flat-square&logo=x)](https://x.com/NextXFrontier)
+
+---
+
 X (Twitter) algorithm rules, viral strategies, and article best practices. Boost engagement, avoid reach death, write posts that actually perform.
 
 ## Install
